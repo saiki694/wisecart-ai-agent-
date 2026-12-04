@@ -1,0 +1,8 @@
+{
+  "name": "WISECART AI",
+  "description": "Smart Household Grocery Intelligence and Cooking Assistant",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
